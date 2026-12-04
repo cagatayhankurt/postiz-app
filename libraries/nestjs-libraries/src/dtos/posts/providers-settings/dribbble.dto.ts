@@ -2,7 +2,6 @@ import {
   IsDefined,
   IsOptional,
   IsString,
-  IsUrl,
   MinLength,
 } from 'class-validator';
 
@@ -16,6 +15,5 @@ export class DribbbleDto {
 
   @IsString()
   @IsOptional()
-  @IsUrl()
   team: string;
 }
